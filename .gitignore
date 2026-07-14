@@ -33,3 +33,8 @@ docs/
 *.txt
 
 *.zip
+
+05_src/assignment_chat/chroma_db/
+
+05_src/assignment_chat/documents/raw/sawh2020_molcell.pdf
+05_src/assignment_chat/documents/raw/sawh2022_curropin.pdf
